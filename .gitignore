@@ -1,0 +1,49 @@
+# ══════════════════════════════════════════════════════════════
+# .gitignore — WiSensor LoRaWAN Backend (Python / FastAPI)
+# ══════════════════════════════════════════════════════════════
+
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# ── Virtual environment ─────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── Environment variables (contiene contraseñas/secretos) ───
+.env
+
+# ── IDE / Editor ────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS files ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ────────────────────────────────────────────────────
+*.log
+
+# ── Coverage & Testing ─────────────────────────────────────
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+
+# ── Misc ────────────────────────────────────────────────────
+*.bak
+*.tmp
+*.temp
